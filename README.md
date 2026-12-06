@@ -9,7 +9,7 @@
 
 **[⬇ Download latest](https://github.com/seunggabi/jetbrains-agent-tabs/releases/latest)** · Settings → Plugins → ⚙ → Install Plugin from Disk
 
-JetBrains IDE plugin (IntelliJ IDEA, PyCharm, WebStorm, GoLand, … — tested in IntelliJ IDEA) that appends `⏳|❓|✓ <branch>` to the project window title and manages project tabs — useful when project windows are merged into tabs on macOS, each running a coding agent. On Windows and Linux each project stays its own window; Agent Tabs numbers them in the same order and switches between them (see [Platform support](#platform-support)).
+JetBrains IDE plugin (IntelliJ IDEA, PyCharm, WebStorm, GoLand, … — tested in IntelliJ IDEA) that appends `⏳|❓|✓ <branch>` to the project window title and manages project tabs — useful when project windows are merged into tabs on macOS, each running a coding agent. On Windows and Linux each project stays its own window; Agent Tabs numbers them in the same order and switches between them (see [Platform support](#platform-support)). For a real tab bar there, add the companion plugin [Project Window Tabs](https://github.com/seunggabi/jetbrains-window-tabs).
 
 Pairs with [claude-dashboard](https://github.com/seunggabi/claude-dashboard) (`brew install seunggabi/tap/claude-dashboard && claude-dashboard setup`): every opened project gets a Claude Code session in tmux, and its state (working / waiting for you / done) shows on the tab. See [Agent status with claude-dashboard](#agent-status-with-claude-dashboard-recommended).
 
@@ -38,6 +38,7 @@ Non-matching or invalid regex falls back to the full branch name.
 |---|---|---|---|
 | Title `⏳/❓/✓ <branch>`, PR / CI, ● + notification, Project Tabs panel, hibernate, auto close editors | Yes | Yes | Yes |
 | Tab sorting (release branches last) | Yes, in the merged window tab bar | No tab bar: the same order numbers the windows (shortcuts and Project Tabs rows) | Same as Windows |
+| Tab bar | macOS merged window tabs | With [Project Window Tabs](https://github.com/seunggabi/jetbrains-window-tabs): windows stacked in one place, a toolbar tab strip in the same order with `⏳/❓/✓ <branch>` | Same as Windows |
 | Switching keys | Cmd+1…9, Cmd+[ / ], Cmd+', Cmd+0, Cmd+T | Ctrl+Alt+1…8, Ctrl+Alt+9 last, Ctrl+Alt+[ / ], Ctrl+Alt+', Ctrl+Alt+0, Ctrl+Alt+` | Ctrl+Alt+1…3, Ctrl+Alt+[ / ], Ctrl+Alt+', Ctrl+Alt+0, Ctrl+Alt+` (4…9 unbound, see below) |
 | Agent state from claude-dashboard (tmux) | Yes | No: tmux and claude-dashboard need WSL, out of the IDE's reach; use terminal titles | Yes (tmux from the package manager or Linuxbrew) |
 | ⏳ / ✓ from terminal titles | Yes | Yes | Yes |
